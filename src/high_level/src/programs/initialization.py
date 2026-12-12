@@ -3,13 +3,12 @@ import threading
 from enum import Enum
 
 from drivers import I2CArduino, Lidar  # , ToF
-from .camera_proxy import CameraProxy
-
 from high_level.autotech_constant import (
     CAMERA_SOCKET_ADRESS,
     LIDAR_SOCKET_ADRESS,
 )
 
+from .camera_proxy import CameraProxy
 from .program import Program
 
 
